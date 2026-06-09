@@ -1,0 +1,8 @@
+pyproject.toml
+setup.py
+birch_data_generation/__init__.py
+birch_data_generation/birch_data_generation.ctf
+birch_data_generation_R2023b.egg-info/PKG-INFO
+birch_data_generation_R2023b.egg-info/SOURCES.txt
+birch_data_generation_R2023b.egg-info/dependency_links.txt
+birch_data_generation_R2023b.egg-info/top_level.txt

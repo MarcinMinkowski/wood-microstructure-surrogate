@@ -1,0 +1,63 @@
+{
+"Dataset_params":[
+	{
+        "sizeVolume": [500,1200,300],
+        "saveSlice": 100,
+        "random_seed": 5,
+	"cellR": 14,
+        "cellLength": 2339,
+        "cellLengthVariance": 580,
+        "rayCellLength": 61,
+        "rayCell_variance": 14,
+        "rayCellNum": 11.30,
+        "rayCellNumStd": 3.30,
+        "vesselLength": 779,
+        "vesselLengthVariance": 190,
+        "raywHeight": 40,
+        "raySpace": 19,
+        "isExistVessel": 0,
+        "isExistRayCell": 1,
+        "cellWallThick": 4
+        },
+
+        {
+        "sizeVolume": [600,700,300],
+        "saveSlice": 20,
+        "random_seed": 6,
+        "cellR": 13,
+        "cellLength": 2330,
+        "cellLengthVariance": 580,
+        "rayCellLength": 51,
+        "rayCell_variance": 14,
+        "rayCellNum": 11.30,
+        "rayCellNumStd": 3.30,
+        "vesselLength": 749,
+        "vesselLengthVariance": 190,
+        "raywHeight": 30,
+        "raySpace": 19,
+        "isExistVessel": 0,
+        "isExistRayCell": 1,
+        "cellWallThick": 4
+        },
+
+        {
+        "sizeVolume": [700,400,300],
+        "saveSlice": 50,
+        "random_seed": 7,
+        "cellR": 15,
+        "cellLength": 2389,
+        "cellLengthVariance": 580,
+        "rayCellLength": 66,
+        "rayCell_variance": 14,
+        "rayCellNum": 11.30,
+        "rayCellNumStd": 3.30,
+        "vesselLength": 789,
+        "vesselLengthVariance": 190,
+        "raywHeight": 50,
+        "raySpace": 19,
+        "isExistVessel": 0,
+        "isExistRayCell": 1,
+        "cellWallThick": 4
+        }
+        ]
+}

@@ -1,0 +1,23 @@
+{
+    "sizeVolume": [
+        600,
+        700,
+        300
+    ],
+    "saveSlice": 20,
+    "random_seed": 6,
+    "cellR": 13,
+    "cellLength": 2330,
+    "cellLengthVariance": 580,
+    "rayCellLength": 51,
+    "rayCell_variance": 14,
+    "rayCellNum": 11.3,
+    "rayCellNumStd": 3.3,
+    "vesselLength": 749,
+    "vesselLengthVariance": 190,
+    "raywHeight": 30,
+    "raySpace": 19,
+    "isExistVessel": 0,
+    "isExistRayCell": 1,
+    "cellWallThick": 4
+}
